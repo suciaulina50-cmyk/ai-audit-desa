@@ -1,0 +1,8 @@
+kode,uraian,kelompok,anggaran,realisasi,metode_bayar,bukti
+1.1.01,Penghasilan tetap Kepala Desa dan Perangkat,siltap_tunjangan,280000000,280000000,nontunai,ada
+1.1.04,Tunjangan BPD,siltap_tunjangan,60000000,60000000,nontunai,ada
+1.2.01,Operasional perkantoran,kegiatan,95000000,102500000,nontunai,ada
+2.3.10,Rehabilitasi jalan desa,kegiatan,450000000,430000000,nontunai,ada
+2.2.02,Penyelenggaraan Posyandu,kegiatan,75000000,20000000,tunai,ada
+3.4.01,Pembinaan PKK,kegiatan,40000000,38000000,tunai,tidak
+4.2.01,Pelatihan usaha mikro,kegiatan,50000000,0,-,-
